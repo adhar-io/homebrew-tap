@@ -5,21 +5,21 @@
 class Adhar < Formula
   desc "Open Foundation for Cloud-Native Platform Engineering"
   homepage "https://adhar.io"
-  version "0.1.91"
+  version "0.1.92"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/adhar-io/adhar/releases/download/v0.1.91/adhar-0.1.91-darwin-amd64.tar.gz"
-      sha256 "28387ea42dce6bda2491cf5d498c964d31338be67fd6f0eaef7aa148ed7a28d1"
+      url "https://github.com/adhar-io/adhar/releases/download/v0.1.92/adhar-0.1.92-darwin-amd64.tar.gz"
+      sha256 "eef3988133bf0543552405345389c8faf710ab80eb6648c9bf8f0026fc400e68"
 
       def install
         bin.install "adhar"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/adhar-io/adhar/releases/download/v0.1.91/adhar-0.1.91-darwin-arm64.tar.gz"
-      sha256 "87d579f47dd7210baa13e8c4853707bbab2ff1a6b95e32ee5cc7bce354ee949c"
+      url "https://github.com/adhar-io/adhar/releases/download/v0.1.92/adhar-0.1.92-darwin-arm64.tar.gz"
+      sha256 "f0da33f867a27d600cfceac013f1fcc58e08ea499e947a6c2973a03311ecc951"
 
       def install
         bin.install "adhar"
@@ -30,8 +30,8 @@ class Adhar < Formula
   on_linux do
     if Hardware::CPU.intel?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/adhar-io/adhar/releases/download/v0.1.91/adhar-0.1.91-linux-amd64.tar.gz"
-        sha256 "ee9f820921a4fdf4eaa111aca11277389fbefa4b493ac7cae046af657768b323"
+        url "https://github.com/adhar-io/adhar/releases/download/v0.1.92/adhar-0.1.92-linux-amd64.tar.gz"
+        sha256 "2ef361de65d6d482a6ceb0f06e81201f62bdcb5a40b3252a985895a107503db3"
 
         def install
           bin.install "adhar"
@@ -40,8 +40,8 @@ class Adhar < Formula
     end
     if Hardware::CPU.arm?
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/adhar-io/adhar/releases/download/v0.1.91/adhar-0.1.91-linux-arm64.tar.gz"
-        sha256 "d646d01e89a6452823351cef0fb22595e02115d4cac1772290f771161302cb8c"
+        url "https://github.com/adhar-io/adhar/releases/download/v0.1.92/adhar-0.1.92-linux-arm64.tar.gz"
+        sha256 "56e65e7a62f2f56b5040992580ddac6eb15b1be8ba30c6a194ec2c26f0befb24"
 
         def install
           bin.install "adhar"
